@@ -39,6 +39,8 @@ jobs:
       matrix:
         include:
           - { arch: arm64, os: macos-15 }
+          - { arch: arm64, os: macos-15, n: 2 }
+          - { arch: arm64, os: macos-15, n: 3 }
           - { arch: x64, os: macos-15-intel }
           - { arch: x64, os: macos-15-intel, n: 2 }
           - { arch: x64, os: macos-15-intel, n: 3 }
